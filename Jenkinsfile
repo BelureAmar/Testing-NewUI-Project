@@ -2,7 +2,7 @@ pipeline{
     agent any
     
     environment {
-        DEPLOY_FILE  = 'deploy.yml'
+        DEPLOY_FILE  = 'deploy.yaml'
         DOMAIN       = 'dev.amarbelure.online'
     }
     
