@@ -9,7 +9,7 @@ pipeline{
     stages{
         stage('Git-checkout'){
             steps{
-                git branch: 'main' , url: 'https://github.com/BelureAmar/Devops-Project.git'
+                git branch: 'main' , url: 'https://github.com/BelureAmar/Testing-NewUI-Project'
             }
         }
         
