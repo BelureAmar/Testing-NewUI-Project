@@ -18,13 +18,6 @@ pipeline{
                 sh 'docker build -t amarkumar3/amarkumar .'
             }
         }
-        stage('Containerisation'){
-            steps{
-                sh '''
-                docker run -it -d --name c2 -p 9008:8080 amarkumar3/amarkumar
-                '''
-            }
-        }
         stage('Login to Docker Hub') {
                     steps {
                         script {
